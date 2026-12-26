@@ -21,16 +21,20 @@
       --shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     }
 
-    [data-theme="dark"] {
-      --bg: #12131a;
-      --text: #e6e8f2;
-      --accent: #ff4d4d;      /* Dark mode accent (red) */
-      --panel: #1f1f25;
-      --muted: #aaa;
-      --card: #1f1f25;
-      --shadow: 0 2px 8px rgba(255, 77, 77, 0.15);
-    }
+  
 
+   [data-theme="dark"] {
+  --bg: #12131a;
+  --text: #e6e8f2;
+  --accent: #ff4d4d;      /* Dark mode accent (red) */
+  --panel: #1f1f25;
+  --muted: #aaa;
+  --card: #1f1f25;
+  --shadow: 0 2px 8px rgba(255, 77, 77, 0.15);
+}
+
+[data-theme="dark"] .project-link { color: #7db4ff; }       /* calm sky blue */
+[data-theme="dark"] .project-link:hover { color: #a8cdff; }
     /* ========== GLOBAL STYLES ========== */
     *, *::before, *::after { box-sizing: border-box; }
     body {
